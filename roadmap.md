@@ -1,0 +1,3 @@
+- [x] Verify the requested email address is the only email used across the site.
+- [x] Prepare and inspect a current cPanel upload ZIP.
+- [x] Write and inspect a concise upload guide.
