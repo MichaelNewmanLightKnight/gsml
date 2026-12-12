@@ -1,3 +1,6 @@
 - [x] Verify the requested email address is the only email used across the site.
 - [x] Prepare and inspect a current cPanel upload ZIP.
 - [x] Write and inspect a concise upload guide.
+- [x] Diagnose the cPanel internal redirect error from the supplied server log.
+- [x] Test and package loop-safe Apache hosting rules.
+- [ ] Verify the live domain after the owner applies the repair (blocked on cPanel access).
